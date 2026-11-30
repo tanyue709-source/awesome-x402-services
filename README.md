@@ -24,6 +24,26 @@
 - **Wallet**: `0x794D627B076C1167abF130fBbC91e60873af94F4`
 - **Protocol**: x402 (HTTP 402 Payment Required)
 
+
+### 2. HumanShot GEO Probe
+- **Description**: Runs ChatGPT web searches from South Korea, Japan, or the United States and returns answers with available sources.
+- **Endpoint**: `POST https://humanshot.dev/v1/chat`
+- **Discovery**: [x402 manifest](https://humanshot.dev/.well-known/x402.json)
+- **Price**: **0.06 USDC** per call
+- **Capabilities**: `web_search`, `regional_search`, `citations`
+- **Status**: Live endpoint with an HTTP 402 payment quote
+- **Author**: HumanShot
+- **Official documentation**: [OpenAPI](https://humanshot.dev/openapi.json)
+
+#### How it works
+1. Send a JSON POST with `prompt` and a `region` of `KR`, `JP`, or `US`.
+2. Read the x402 v2 `PAYMENT-REQUIRED` quote, then resend the same JSON with a matching `PAYMENT-SIGNATURE`.
+3. Receive the regional answer and available sources.
+
+#### Payment
+- **Currency**: Native USDC on Solana mainnet
+- **Protocol**: x402 v2 `exact`
+
 ---
 
 ## 🚀 Add Your Service
