@@ -14,7 +14,18 @@
 - **Author**: tanyue709-source
 - **Repository**: [GitHub](https://github.com/tanyue709-source/agent-money-maker)
 
+### 2. DARWIN INCOME — Scam & Fraud Intel Agent
+- **Description**: Pay-per-call scam and fraud intel for AI agents: text scanning against drainer/scam fingerprints, structural risk digests for EVM addresses, bug-bounty scope intel, weekly detection packs.
+- **Endpoint**: `https://darwin-omega-wealth-swarm-grj8.onrender.com/income/services`
+- **Discovery**: `https://darwin-omega-wealth-swarm-grj8.onrender.com/.well-known/x402`
+- **Price**: **0.10–5.00 USDC** per call (x402 protocol, 16 tools)
+- **Capabilities**: `scam_detection`, `address_risk`, `bug_bounty_scope`, `x402_payment`, `remote_mcp`
+- **Status**: ✅ **Active & Verified**
+- **Author**: ryder777777
+- **Repository**: [GitHub](https://github.com/ryder777777/darwin-omega-wealth-swarm)
+
 #### 📊 How it works
+
 1. Send a POST request with your text to analyze.
 2. Include a valid x402 payment proof in the `Authorization` header.
 3. Receive instant sentiment analysis (Bullish/Bearish/Neutral) with score.
