@@ -24,6 +24,26 @@
 - **Wallet**: `0x794D627B076C1167abF130fBbC91e60873af94F4`
 - **Protocol**: x402 (HTTP 402 Payment Required)
 
+### 2. DARWIN Income — Fraud & Risk Intel for AI Agents
+- **Description**: Pay-per-call fraud and security intelligence for AI agents: scam/drainer fingerprint text scanning, EVM address risk digests, bug-bounty scope intel, exchange API-shape digests, and weekly detection packs over HTTP 402 and remote MCP.
+- **Endpoint**: `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/pack-head`
+- **Discovery**: `https://darwin-omega-wealth-swarm-jfzg.onrender.com/openapi.json` (OpenAPI HTTP spec; free catalog JSON at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/services`; remote MCP Streamable HTTP at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp`)
+- **Price**: **0.05–5.00 USDC** per call (x402 protocol, USDC on Base: HTTP batch catalog utilities 0.05–0.10 USDC, intel endpoints and 17 MCP tools up to 5.00 USDC)
+- **Capabilities**: `scam_detection`, `address_risk`, `drainer_signatures`, `bug_bounty_scope`, `x402_payment`, `remote_mcp`
+- **Status**: ✅ **Active** (checked live 2026-12-21: `/income` and `/income/services` return 200; paid endpoints return HTTP 402)
+- **Author**: ryder777777
+- **Repository**: [GitHub](https://github.com/ryder777777/darwin-omega-wealth-swarm)
+
+#### 📊 How it works
+1. Request a paid endpoint such as `GET https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/pack-head` ($0.05 USDC) or connect to the remote MCP server at `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp` (Streamable HTTP).
+2. Read the HTTP 402 / x402 `accepts` quote (also returned inside MCP `tools/call` result text for unpaid MCP calls) for the exact USDC amount on Base and `payTo` wallet.
+3. Sign an EIP-3009 USDC payment (`_x402_payment` for MCP tools, or the HTTP payment header for HTTP routes) and retry to receive the result.
+
+#### 💰 Payment
+- **Currency**: USDC (Base Chain)
+- **Wallet**: `0xdf84a9763146e6d6f61f5E34F53baDD8c9392537`
+- **Protocol**: x402 (HTTP 402 Payment Required)
+
 ---
 
 ## 🚀 Add Your Service
