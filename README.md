@@ -26,6 +26,11 @@
 
 ---
 
+### 2. Magent Clinical Calculators & Medical Code Lookup
+- **Website:** [magentlab.com](https://magentlab.com) | **MCP Repo:** [Marciola/magent-mcp](https://github.com/Marciola/magent-mcp)
+- **What it does:** 842 peer-reviewed clinical calculators (eGFR, CrCl, CHA2DS2-VASc, FIB-4, MELD-Na, BSA, etc.) plus ICD-10-CM, RxNorm, and LOINC code lookup with primary-source citations via REST/OpenAPI and MCP (`https://api.magentlab.com/mcp`).
+- **Payment:** `$0.005` USDC per call on Base (`eip155:8453`) via x402 v2 (`https://api.magentlab.com/.well-known/x402`).
+
 ## 🚀 Add Your Service
 Want to add your x402 agent service here?
 1. Ensure your service is public and supports x402.
